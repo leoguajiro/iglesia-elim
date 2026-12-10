@@ -28,17 +28,16 @@ var EVENTS = [
     fecha: "",
     lugar: "Quemado de Güines",
     descripcion: "Café gratuito, conversación y oración con personas de la comunidad. Visión para evangelizar.",
-    portada: "",
-    fotos: [],
-    fotosPendientes: [
-      "assets/cafe-con-jesus-01.jpg",
-      "assets/cafe-con-jesus-02.jpg",
-      "assets/cafe-con-jesus-03.jpg",
-      "assets/cafe-con-jesus-04.jpg",
-      "assets/cafe-con-jesus-05.jpg",
-      "assets/cafe-con-jesus-06.jpg",
-      "assets/cafe-con-jesus-07.jpg",
-      "assets/cafe-con-jesus-08.jpg"
+    portada: "assets/cafe-con-jesus-01.jpg",
+    fotos: [
+      { src: "assets/cafe-con-jesus-01.jpg", caption: "Sirviendo café en el parque" },
+      { src: "assets/cafe-con-jesus-02.jpg", caption: "Conversando con personas de la comunidad" },
+      { src: "assets/cafe-con-jesus-03.jpg", caption: "Compartiendo café y literatura" },
+      { src: "assets/cafe-con-jesus-04.jpg", caption: "El equipo de Café con Jesús" },
+      { src: "assets/cafe-con-jesus-05.jpg", caption: "Tablero 'Mi Petición' y cartel de Café con Jesús" },
+      { src: "assets/cafe-con-jesus-06.jpg", caption: "Sirviendo café a las personas del parque" },
+      { src: "assets/cafe-con-jesus-07.jpg", caption: "Una persona deja su petición" },
+      { src: "assets/cafe-con-jesus-08.jpg", caption: "Ofreciendo café y oración" }
     ]
   },
   {
