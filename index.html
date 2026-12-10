@@ -190,6 +190,60 @@ html[data-theme="dark"] .event-album h3{color:#fff}
 .min-card .min-body{padding:22px 24px 26px}
 .min-card h3{font-size:1.35rem;margin-bottom:8px}
 
+/* Donar / Ayudar */
+#donar{background:var(--sky-soft)}
+.preview-note{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:.94rem;color:var(--muted);max-width:720px}
+.preview-note b{color:var(--coral-ink)}
+.donar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.donar-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.donar-grid{grid-template-columns:1fr}}
+.donar-card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:24px;text-align:left;width:100%;color:var(--ink);box-shadow:var(--shadow);transition:border-color .15s}
+.donar-card:hover{border-color:var(--sky)}
+.donar-card.selected{border-color:var(--coral-ink)}
+.donar-card .ico{width:52px;height:52px;border-radius:16px;background:var(--chip-bg);display:grid;place-items:center;margin-bottom:14px}
+.donar-card .ico svg{width:27px;height:27px;stroke:var(--chip-ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.donar-card h3{font-size:1.3rem}
+.donar-card p{color:var(--muted);font-size:.93rem;margin:8px 0 16px}
+.donar-card .amount-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.donar-card .amount{font-size:1.5rem;font-weight:700;color:var(--coral-ink)}
+.donar-card .amount small{font-size:.8rem;color:var(--muted);font-weight:500}
+.donar-card .choose{font-weight:600;color:var(--sky-ink);font-size:.9rem}
+html[data-theme="dark"] .donar-card .choose{color:var(--chip-ink)}
+.donar-card.selected .choose{color:var(--coral-ink)}
+.donar-layout{display:grid;grid-template-columns:1.08fr .92fr;gap:22px;margin-top:36px;align-items:start}
+@media(max-width:820px){.donar-layout{grid-template-columns:1fr}}
+.donar-panel{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:28px}
+.donar-panel h3{font-size:1.55rem}
+.donar-label{font-weight:600;font-size:.92rem;margin:22px 0 10px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--chip-bg);border-radius:14px;padding:5px;gap:5px}
+.seg button{border:0;background:transparent;border-radius:10px;padding:12px;min-height:48px;font-weight:600;color:var(--muted)}
+.seg button.active{background:var(--card);color:var(--ink);box-shadow:0 3px 10px rgba(38,110,140,.14)}
+.amount-chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:460px){.amount-chips{grid-template-columns:1fr 1fr}}
+.amount-chip{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:14px 6px;min-height:54px;font-weight:700;font-size:1.05rem;color:var(--ink)}
+.amount-chip.active{border-color:var(--coral-ink);background:var(--coral-soft);color:#7A2A1D}
+.custom-amount{display:flex;align-items:center;gap:10px;margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--input-bg)}
+.custom-amount:focus-within{border-color:var(--sky)}
+.custom-amount span{font-weight:700;color:var(--muted);font-size:1.1rem}
+.custom-amount input{border:0;outline:0;width:100%;min-height:48px;font-size:1.05rem;font-weight:600;color:var(--ink);background:transparent;font-family:inherit}
+.custom-amount input::placeholder{color:var(--muted);font-weight:400}
+.pay-methods{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:460px){.pay-methods{grid-template-columns:1fr}}
+.pay-method{border:2px solid var(--line);background:var(--card);border-radius:14px;min-height:54px;padding:12px;font-weight:600;color:var(--ink)}
+.pay-method.active{border-color:var(--sky-ink);background:var(--chip-bg)}
+.pay-method small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.donar-summary{background:var(--sky-ink);color:#fff;border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.donar-summary h3{color:#fff;font-size:1.5rem}
+.sum-row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.sum-row span{opacity:.85}
+.sum-row strong{text-align:right}
+.sum-row.total{border-bottom:0;font-size:1.15rem}
+.donar-btn{width:100%;justify-content:center;margin-top:16px;font-size:1.05rem}
+.donar-secure{font-size:.9rem;opacity:.88;margin:14px 0 0;text-align:center}
+.donar-alert{display:none;margin-top:16px;background:#fff;color:#263B47;border-radius:14px;padding:16px}
+.donar-alert.show{display:block}
+.donar-alert b{color:var(--coral-ink)}
+
 /* Contacto */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;margin-top:40px;align-items:start}
 @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
@@ -243,6 +297,7 @@ footer a:hover{color:var(--coral-ink)}
       <a href="#recuerdos">Recuerdos</a>
       <a href="#eventos">Eventos</a>
       <a href="#ministerios">Ministerios</a>
+      <a href="#donar">Donar</a>
       <a href="#contacto">Contacto</a>
     </div>
     <button id="themeBtn" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Tema claro / oscuro">◐</button>
@@ -440,6 +495,96 @@ footer a:hover{color:var(--coral-ink)}
   </div>
 </section>
 
+<section id="donar">
+  <div class="wrap">
+    <p class="kicker">Donar / Ayudar</p>
+    <h2>Ayudar también es sembrar</h2>
+    <div class="rule"></div>
+    <p class="lead">«Dios ama al dador alegre» (2 Corintios 9:7). Escoge un proyecto, el monto que puedas y si quieres ayudar una sola vez o cada mes.</p>
+    <p class="preview-note"><b>Vista previa:</b> esta sección todavía no está conectada a ninguna cuenta de pago. Puedes probar cómo funcionaría, pero <b>no se cobra nada</b>.</p>
+
+    <div class="donar-grid" id="donarGrid">
+      <button class="donar-card selected reveal" type="button" data-project="Comida para una familia" data-amount="25" aria-pressed="true">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M5 11c0 5 3 8 7 8s7-3 7-8M8 7c1-2 3-3 4-3s3 1 4 3"/></svg></span>
+        <h3>Comida para una familia</h3>
+        <p>Ayuda a preparar alimentos y llevarlos a una familia que lo necesita.</p>
+        <span class="amount-row"><span class="amount">$25 <small>sugerido</small></span><span class="choose">Escogido ✓</span></span>
+      </button>
+      <button class="donar-card reveal" type="button" data-project="Café con Jesús" data-amount="10" aria-pressed="false">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h2a3 3 0 0 1 0 6h-2M8 3v3M12 3v3"/></svg></span>
+        <h3>Café con Jesús</h3>
+        <p>Apoya el café gratuito, la conversación y la oración con personas de la comunidad.</p>
+        <span class="amount-row"><span class="amount">$10 <small>sugerido</small></span><span class="choose">Escoger</span></span>
+      </button>
+      <button class="donar-card reveal" type="button" data-project="Ropa y calzado" data-amount="20" aria-pressed="false">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 8l3 3 2-1v10h6V10l2 1 3-3-5-4a3 3 0 0 1-6 0z"/></svg></span>
+        <h3>Ropa y calzado</h3>
+        <p>Para reunir, clasificar y entregar ropa y zapatos a niños y adultos.</p>
+        <span class="amount-row"><span class="amount">$20 <small>sugerido</small></span><span class="choose">Escoger</span></span>
+      </button>
+      <button class="donar-card reveal" type="button" data-project="Ayuda a ancianos" data-amount="35" aria-pressed="false">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></span>
+        <h3>Ayuda a ancianos</h3>
+        <p>Comida, artículos básicos y acompañamiento para una persona mayor sola o enferma.</p>
+        <span class="amount-row"><span class="amount">$35 <small>sugerido</small></span><span class="choose">Escoger</span></span>
+      </button>
+      <button class="donar-card reveal" type="button" data-project="Ayuda a niños" data-amount="15" aria-pressed="false">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg></span>
+        <h3>Ayuda a niños</h3>
+        <p>Útiles, meriendas y materiales para los niños de la iglesia y la comunidad.</p>
+        <span class="amount-row"><span class="amount">$15 <small>sugerido</small></span><span class="choose">Escoger</span></span>
+      </button>
+      <button class="donar-card reveal" type="button" data-project="Donde más se necesite" data-amount="50" aria-pressed="false">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 10c2-3 5-4 7-4s5 1 7 4M7 21h10"/></svg></span>
+        <h3>Donde más se necesite</h3>
+        <p>La iglesia usa la ayuda en la necesidad más urgente de ese momento.</p>
+        <span class="amount-row"><span class="amount">$50 <small>sugerido</small></span><span class="choose">Escoger</span></span>
+      </button>
+    </div>
+
+    <div class="donar-layout">
+      <div class="donar-panel reveal">
+        <h3 id="donarProject">Comida para una familia</h3>
+
+        <p class="donar-label" id="donarFreqLabel">¿Cada cuánto?</p>
+        <div class="seg" role="group" aria-labelledby="donarFreqLabel">
+          <button type="button" class="donar-freq active" data-freq="Una sola vez" aria-pressed="true">Una sola vez</button>
+          <button type="button" class="donar-freq" data-freq="Cada mes" aria-pressed="false">Cada mes</button>
+        </div>
+
+        <p class="donar-label" id="donarAmountLabel">Monto</p>
+        <div class="amount-chips" role="group" aria-labelledby="donarAmountLabel">
+          <button type="button" class="amount-chip" data-amount="10" aria-pressed="false">$10</button>
+          <button type="button" class="amount-chip active" data-amount="25" aria-pressed="true">$25</button>
+          <button type="button" class="amount-chip" data-amount="50" aria-pressed="false">$50</button>
+          <button type="button" class="amount-chip" data-amount="100" aria-pressed="false">$100</button>
+        </div>
+        <label class="custom-amount"><span aria-hidden="true">$</span><input id="donarCustom" type="number" min="1" step="1" inputmode="decimal" placeholder="Otro monto, el que puedas" aria-label="Otro monto, el que puedas"></label>
+
+        <p class="donar-label" id="donarPayLabel">Forma de pago</p>
+        <div class="pay-methods" role="group" aria-labelledby="donarPayLabel">
+          <button type="button" class="pay-method active" data-method="Tarjeta / Apple Pay / Google Pay" aria-pressed="true">Tarjeta / Apple Pay / Google Pay<small>pago en línea</small></button>
+          <button type="button" class="pay-method" data-method="Zelle directo" aria-pressed="false">Zelle directo<small>sin comisión, de banco a banco</small></button>
+        </div>
+      </div>
+
+      <aside class="donar-summary reveal" aria-live="polite">
+        <h3>Resumen</h3>
+        <div class="sum-row"><span>Proyecto</span><strong id="sumProject">Comida para una familia</strong></div>
+        <div class="sum-row"><span>Frecuencia</span><strong id="sumFreq">Una sola vez</strong></div>
+        <div class="sum-row"><span>Forma de pago</span><strong id="sumMethod">Tarjeta / Apple Pay / Google Pay</strong></div>
+        <div class="sum-row total"><span>Donación</span><strong id="sumAmount">$25.00</strong></div>
+        <button class="btn btn-coral donar-btn" id="donarBtn" type="button">Donar $25.00</button>
+        <p class="donar-secure">Vista previa: todavía no se cobra nada. Con Zelle directo la ayuda llega completa, sin comisión.</p>
+        <div class="donar-alert" id="donarAlert" role="status">
+          <b>Esto es solo una vista previa.</b><br>
+          La sección de donaciones aún no está conectada a ninguna cuenta de pago, así que no se cobró nada. Cuando esté lista, este mismo botón funcionará de verdad.
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <section id="contacto" class="alt">
   <div class="wrap">
     <p class="kicker">Contacto</p>
@@ -618,6 +763,79 @@ document.getElementById("newsForm").addEventListener("submit", function(e){
     encodeURIComponent("Quiero recibir noticias de la Iglesia Elim") +
     "&body=" + encodeURIComponent("Hola, quiero suscribirme para recibir noticias de la iglesia. Mi correo es: " + email);
 });
+
+/* Donar / Ayudar (vista previa, sin cobros) */
+(function(){
+  var state = {project:"Comida para una familia", amount:25, freq:"Una sola vez", method:"Tarjeta / Apple Pay / Google Pay"};
+  var custom = document.getElementById("donarCustom");
+  function money(n){ return "$" + n.toFixed(2); }
+  function render(){
+    var suffix = state.freq === "Cada mes" ? " / mes" : "";
+    document.getElementById("donarProject").textContent = state.project;
+    document.getElementById("sumProject").textContent = state.project;
+    document.getElementById("sumFreq").textContent = state.freq;
+    document.getElementById("sumMethod").textContent = state.method;
+    document.getElementById("sumAmount").textContent = money(state.amount) + suffix;
+    document.getElementById("donarBtn").textContent = "Donar " + money(state.amount) + (state.freq === "Cada mes" ? " cada mes" : "");
+    document.querySelectorAll(".amount-chip").forEach(function(c){
+      var active = Number(c.getAttribute("data-amount")) === state.amount && !custom.value;
+      c.classList.toggle("active", active);
+      c.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  document.querySelectorAll("#donarGrid .donar-card").forEach(function(card){
+    card.addEventListener("click", function(){
+      document.querySelectorAll("#donarGrid .donar-card").forEach(function(c){
+        c.classList.remove("selected");
+        c.setAttribute("aria-pressed", "false");
+        c.querySelector(".choose").textContent = "Escoger";
+      });
+      card.classList.add("selected");
+      card.setAttribute("aria-pressed", "true");
+      card.querySelector(".choose").textContent = "Escogido ✓";
+      state.project = card.getAttribute("data-project");
+      state.amount = Number(card.getAttribute("data-amount"));
+      custom.value = "";
+      render();
+    });
+  });
+  document.querySelectorAll(".donar-freq").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll(".donar-freq").forEach(function(x){
+        x.classList.remove("active"); x.setAttribute("aria-pressed", "false");
+      });
+      b.classList.add("active"); b.setAttribute("aria-pressed", "true");
+      state.freq = b.getAttribute("data-freq"); render();
+    });
+  });
+  document.querySelectorAll(".amount-chip").forEach(function(c){
+    c.addEventListener("click", function(){
+      state.amount = Number(c.getAttribute("data-amount"));
+      custom.value = "";
+      render();
+    });
+  });
+  custom.addEventListener("input", function(){
+    var v = parseFloat(custom.value);
+    if (v > 0) state.amount = v;
+    render();
+  });
+  document.querySelectorAll(".pay-method").forEach(function(m){
+    m.addEventListener("click", function(){
+      document.querySelectorAll(".pay-method").forEach(function(x){
+        x.classList.remove("active"); x.setAttribute("aria-pressed", "false");
+      });
+      m.classList.add("active"); m.setAttribute("aria-pressed", "true");
+      state.method = m.getAttribute("data-method"); render();
+    });
+  });
+  document.getElementById("donarBtn").addEventListener("click", function(){
+    var alertBox = document.getElementById("donarAlert");
+    alertBox.classList.add("show");
+    alertBox.scrollIntoView({block:"nearest", behavior:"smooth"});
+  });
+  render();
+})();
 
 if ("IntersectionObserver" in window) {
   var io = new IntersectionObserver(function(entries){
