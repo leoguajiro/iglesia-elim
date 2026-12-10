@@ -9,6 +9,20 @@
 */
 var EVENTS = [
   {
+    id: "servicio-bautismo",
+    titulo: "Servicio de Bautismo",
+    fecha: "",
+    lugar: "Templo Elim",
+    descripcion: "Servicio de bautismo en la iglesia: vidas nuevas en Cristo, con la familia de fe reunida para celebrar.",
+    portada: "assets/bautismo-servicio-04.jpg",
+    fotos: [
+      { src: "assets/bautismo-servicio-01.jpg", caption: "Bautismo en el bautisterio" },
+      { src: "assets/bautismo-servicio-02.jpg", caption: "La congregación reunida en el servicio" },
+      { src: "assets/bautismo-servicio-03.jpg", caption: "Bautismo en el bautisterio" },
+      { src: "assets/bautismo-servicio-04.jpg", caption: "Los bautizados junto al pastor" }
+    ]
+  },
+  {
     id: "cafe-con-jesus",
     titulo: "Café con Jesús",
     fecha: "",
