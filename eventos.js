@@ -1,0 +1,68 @@
+/* Eventos de la Iglesia Elim — UN SOLO LUGAR PARA AÑADIR EVENTOS.
+   Para añadir un evento nuevo: copia un bloque {...} , pégalo al
+   principio de la lista, cambia id, titulo, fecha, descripcion,
+   portada y fotos. Las fotos van en la carpeta assets/ .
+   fecha: escribe la fecha como quieras, por ejemplo "6 de diciembre de 2026".
+   Si no sabes la fecha todavía, déjala en "" y saldrá "Fecha por confirmar".
+   portada: la foto que se ve en la tarjeta de la pantalla principal.
+   fotos: todas las fotos de ese evento, en el orden en que quieres verlas.
+*/
+var EVENTS = [
+  {
+    id: "cafe-con-jesus",
+    titulo: "Café con Jesús",
+    fecha: "",
+    lugar: "Quemado de Güines",
+    descripcion: "Café gratuito, conversación y oración con personas de la comunidad. Visión para evangelizar.",
+    portada: "",
+    fotos: [],
+    fotosPendientes: [
+      "assets/cafe-con-jesus-01.jpg",
+      "assets/cafe-con-jesus-02.jpg",
+      "assets/cafe-con-jesus-03.jpg",
+      "assets/cafe-con-jesus-04.jpg",
+      "assets/cafe-con-jesus-05.jpg",
+      "assets/cafe-con-jesus-06.jpg",
+      "assets/cafe-con-jesus-07.jpg",
+      "assets/cafe-con-jesus-08.jpg"
+    ]
+  },
+  {
+    id: "bautismo-mar",
+    titulo: "Bautismo en el mar",
+    fecha: "",
+    lugar: "",
+    descripcion: "Vidas nuevas en Cristo: bautismos en el mar, a lo largo de los años.",
+    portada: "assets/bautismo-mar.jpg",
+    fotos: [
+      { src: "assets/bautismo-mar.jpg", caption: "Bautismo en el mar" }
+    ]
+  },
+  {
+    id: "alabanza-adoracion",
+    titulo: "Alabanza y adoración",
+    fecha: "",
+    lugar: "Templo Elim",
+    descripcion: "Servicios, alabanza y celebraciones: así se vive la fe en Elim.",
+    portada: "assets/alabanza.jpg",
+    fotos: [
+      { src: "assets/templo-exterior.jpg", caption: "El templo Elim por fuera" },
+      { src: "assets/alabanza.jpg", caption: "Grupo de alabanza durante un servicio" },
+      { src: "assets/congregacion.jpg", caption: "La congregación reunida en el templo" },
+      { src: "assets/interior-templo.jpg", caption: "Interior del templo Elim" },
+      { src: "assets/altar.jpg", caption: "Miembros de la iglesia junto al altar" }
+    ]
+  },
+  {
+    id: "ninos-oracion",
+    titulo: "Niños y oración",
+    fecha: "",
+    lugar: "Templo Elim",
+    descripcion: "Los más pequeños también tienen su espacio para cantar, aprender de la Biblia y crecer en la fe, y la iglesia ora unos por otros.",
+    portada: "assets/ninos.jpg",
+    fotos: [
+      { src: "assets/ninos.jpg", caption: "Niños de la iglesia participando en un servicio" },
+      { src: "assets/oracion.jpg", caption: "Miembros de la iglesia orando unos por otros" }
+    ]
+  }
+];
