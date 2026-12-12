@@ -126,8 +126,6 @@
     "Ayudar también es sembrar": "Your gift is a seed",
     "«Dios ama al dador alegre» (2 Corintios 9:7). Escoge un proyecto, el monto que puedas y si quieres ayudar una sola vez o cada mes.":
       "“God loves a cheerful giver” (2 Corinthians 9:7). Choose a project, the amount you can give, and whether you would like to help once or every month.",
-    "Vista previa:": "Preview:",
-    "no se cobra nada": "nothing will be charged",
     "Comida para una familia": "Food for a family",
     "Ayuda a preparar alimentos y llevarlos a una familia que lo necesita.":
       "Help prepare meals and bring them to a family in need.",
@@ -160,8 +158,8 @@
     "(opcional)": "(optional)",
     "Tu nombre (opcional)": "Your name (optional)",
     "Quiero donar de forma anónima": "I want to give anonymously",
-    "Tu nombre no se publicará. Cuando las donaciones se activen, el procesador de pago y la persona administradora verán los datos del pago para procesarlo y enviarte el recibo.":
-      "Your name will not be published. When giving is activated, the payment processor and the administrator will see the payment details to process it and send you a receipt.",
+    "Tu nombre no se publicará. El procesador de pago y la persona administradora verán los datos del pago para procesarlo y enviarte el recibo.":
+      "Your name will not be published. The payment processor and the administrator will see the payment details to process it and send you a receipt.",
     "Resumen": "Summary",
     "Proyecto": "Project",
     "Frecuencia": "Frequency",
@@ -169,18 +167,15 @@
     "Sin nombre": "No name",
     "Anónimo": "Anonymous",
     "Donación": "Donation",
-    "Esto es solo una vista previa.": "This is only a preview.",
-    "La sección de donaciones aún no está conectada a ninguna cuenta de pago, así que no se cobró nada. Cuando esté lista, este mismo botón funcionará de verdad.":
-      "The giving section is not connected to any payment account yet, so nothing was charged. When it is ready, this same button will work for real.",
 
     /* Transparencia */
     "Transparencia": "Transparency",
     "Cómo se usará tu ayuda": "How your gift will be used",
-    "Cuando las donaciones estén activas, publicaremos aquí cada mes un resumen sencillo: cuánto se recibió, en qué se usó y a cuántas personas se pudo ayudar, con fotos de la obra.":
-      "Once giving is active, we will post a simple monthly summary here: how much was received, what it was used for, and how many people were helped, with photos of the work.",
+    "Publicaremos aquí cada mes un resumen sencillo: cuánto se recibió, en qué se usó y a cuántas personas se pudo ayudar, con fotos de la obra.":
+      "Every month we will post a simple summary here: how much was received, what it was used for, and how many people were helped, with photos of the work.",
     "Ejemplo de resumen mensual": "Example monthly summary",
-    "así se verá el resumen cuando las donaciones estén activas. Todavía no hay datos reales.":
-      "this is how the summary will look once giving is active. There are no real figures yet.",
+    "Así se verá el resumen mensual. Todavía no hay datos reales.":
+      "This is how the monthly summary will look. There are no real figures yet.",
     "Recibido en el mes": "Received this month",
     "Usado en comida, café, ropa, ancianos y niños": "Used for food, coffee, clothing, seniors, and children",
     "Personas ayudadas": "People helped",
@@ -286,18 +281,19 @@
       "For special activities, vigils, or celebrations, message us on WhatsApp and we will confirm the date and time.",
     "Activa JavaScript para ver las fotos aquí, o entra a la": "Turn on JavaScript to see the photos here, or go to the",
     "página de eventos": "events page",
-    "todavía no se reciben donaciones en línea. Esta sección no está conectada a ninguna cuenta de pago y":
-      "online giving is not open yet. This section is not connected to any payment account and",
-    "Aún no se ha definido quién recibirá los fondos cuando se active.":
-      "Who will receive the funds once it opens has not been decided yet.",
-    "Cuando se active: tarjeta, Apple Pay o Google Pay.": "When it opens: card, Apple Pay, or Google Pay.",
+    "Pago seguro procesado por Stripe: tarjeta, Apple Pay o Google Pay. Recibirás tu recibo por correo.":
+      "Secure payment processed by Stripe: card, Apple Pay, or Google Pay. You will receive your receipt by email.",
     "Monto mínimo $5.": "Minimum amount $5.",
-    "Escribe un monto de $5 o más para probar la vista previa.": "Enter an amount of $5 or more to try the preview.",
-    "Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para confirmar la vista previa.":
-      "That amount is over $1,000. Please check it is correct and press the button again to confirm the preview.",
-    "Probar vista previa — no se cobra": "Try the preview — no charge",
-    "Vista previa — no se cobra nada. Todavía no se reciben donaciones en línea.":
-      "Preview — nothing is charged. Online giving is not open yet.",
+    "Escribe un monto de $5 o más para donar.": "Enter an amount of $5 or more to give.",
+    "Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para continuar al pago seguro.":
+      "That amount is over $1,000. Please check it is correct and press the button again to continue to secure payment.",
+    "Donar ahora": "Donate now",
+    "Las donaciones se reciben en una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la Iglesia Pentecostal Elim de Quemado de Güines, Cuba. En tu estado de cuenta aparecerá IGLESIA ELIM CUBA. Por ahora no son deducibles de impuestos en EE. UU.":
+      "Donations are received in a United States account administered by Leonardo Bernal in support of Iglesia Pentecostal Elim in Quemado de Güines, Cuba. IGLESIA ELIM CUBA will appear on your statement. For now they are not tax-deductible in the United States.",
+    "Pago seguro con Stripe. La donación mensual es de $25 al mes por ahora; en la página de pago confirmas antes de pagar. Se puede cancelar en cualquier momento escribiendo a elimiglesiapentecostal@gmail.com.":
+      "Secure payment with Stripe. Monthly giving is $25 per month for now; you confirm on the payment page before paying. It can be cancelled at any time by writing to elimiglesiapentecostal@gmail.com.",
+    "El enlace de pago aún no está conectado. Escríbenos a elimiglesiapentecostal@gmail.com.":
+      "The payment link is not connected yet. Write to us at elimiglesiapentecostal@gmail.com.",
     "Escríbenos": "Write to us",
     "Para avisos, horarios o pedir oración, escríbenos directamente. Te respondemos por el mismo medio.":
       "For news, service times, or prayer requests, write to us directly. We reply the same way.",

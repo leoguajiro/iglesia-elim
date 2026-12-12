@@ -255,7 +255,7 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
     <h2>Ayudar también es sembrar</h2>
     <div class="rule"></div>
     <p class="lead">«Dios ama al dador alegre» (2 Corintios 9:7). Escoge un proyecto, el monto que puedas y si quieres ayudar una sola vez o cada mes.</p>
-    <p class="preview-note"><b>Vista previa:</b> todavía no se reciben donaciones en línea. Esta sección no está conectada a ninguna cuenta de pago y <b>no se cobra nada</b>. Aún no se ha definido quién recibirá los fondos cuando se active.</p>
+    <p class="donar-note">Las donaciones se reciben en una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la Iglesia Pentecostal Elim de Quemado de Güines, Cuba. En tu estado de cuenta aparecerá IGLESIA ELIM CUBA. Por ahora no son deducibles de impuestos en EE. UU.</p>
 
     <div class="donar-grid" id="donarGrid">
       <button class="donar-card selected reveal" type="button" data-project="Comida para una familia" data-amount="25" aria-pressed="true">
@@ -318,11 +318,11 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
         <p class="donar-error" id="donarError" role="alert"></p>
 
         <p class="donar-label">Forma de pago</p>
-        <p class="pay-note">Cuando se active: tarjeta, Apple Pay o Google Pay.</p>
+        <p class="pay-note">Pago seguro procesado por Stripe: tarjeta, Apple Pay o Google Pay. Recibirás tu recibo por correo.</p>
 
         <p class="donar-label" id="donarNameLabel">Tu nombre <span style="font-weight:400;color:var(--muted)">(opcional)</span></p>
         <label class="donor-name"><input id="donarName" type="text" placeholder="Tu nombre (opcional)" aria-labelledby="donarNameLabel" autocomplete="name"></label>
-        <label class="anon-row"><input id="donarAnon" type="checkbox"><span>Quiero donar de forma anónima<small>Tu nombre no se publicará. Cuando las donaciones se activen, el procesador de pago y la persona administradora verán los datos del pago para procesarlo y enviarte el recibo.</small></span></label>
+        <label class="anon-row"><input id="donarAnon" type="checkbox"><span>Quiero donar de forma anónima<small>Tu nombre no se publicará. El procesador de pago y la persona administradora verán los datos del pago para procesarlo y enviarte el recibo.</small></span></label>
       </div>
 
       <aside class="donar-summary reveal">
@@ -331,13 +331,9 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
         <div class="sum-row"><span>Frecuencia</span><strong id="sumFreq">Una sola vez</strong></div>
         <div class="sum-row"><span>Donante</span><strong id="sumDonor">Sin nombre</strong></div>
         <div class="sum-row total"><span>Donación</span><strong id="sumAmount">$25.00</strong></div>
-        <button class="btn btn-coral donar-btn" id="donarBtn" type="button">Probar vista previa — no se cobra</button>
+        <button class="btn btn-coral donar-btn" id="donarBtn" type="button">Donar ahora</button>
         <p class="sr-only" id="donarStatus" aria-live="polite"></p>
-        <p class="donar-secure">Vista previa — no se cobra nada. Todavía no se reciben donaciones en línea.</p>
-        <div class="donar-alert" id="donarAlert" role="status">
-          <b>Esto es solo una vista previa.</b><br>
-          La sección de donaciones aún no está conectada a ninguna cuenta de pago, así que no se cobró nada. Cuando esté lista, este mismo botón funcionará de verdad.
-        </div>
+        <p class="donar-secure">Pago seguro con Stripe. La donación mensual es de $25 al mes por ahora; en la página de pago confirmas antes de pagar. Se puede cancelar en cualquier momento escribiendo a elimiglesiapentecostal@gmail.com.</p>
       </aside>
     </div>
   </div>
@@ -348,10 +344,10 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
     <p class="kicker">Transparencia</p>
     <h2>Cómo se usará tu ayuda</h2>
     <div class="rule"></div>
-    <p class="lead">Cuando las donaciones estén activas, publicaremos aquí cada mes un resumen sencillo: cuánto se recibió, en qué se usó y a cuántas personas se pudo ayudar, con fotos de la obra.</p>
+    <p class="lead">Publicaremos aquí cada mes un resumen sencillo: cuánto se recibió, en qué se usó y a cuántas personas se pudo ayudar, con fotos de la obra.</p>
     <div class="transp-example reveal">
       <h3>Ejemplo de resumen mensual</h3>
-      <p><b>Vista previa:</b> así se verá el resumen cuando las donaciones estén activas. Todavía no hay datos reales.</p>
+      <p>Así se verá el resumen mensual. Todavía no hay datos reales.</p>
       <div class="transp-rows">
         <div><span>Recibido en el mes</span><strong>$—</strong></div>
         <div><span>Usado en comida, café, ropa, ancianos y niños</span><strong>$—</strong></div>

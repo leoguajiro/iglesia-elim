@@ -182,8 +182,8 @@ body.lb-open{overflow:hidden}
 
 /* Donar / Ayudar */
 #donar{background:var(--sky-soft)}
-.preview-note{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:.94rem;color:var(--muted);max-width:720px}
-.preview-note b{color:var(--coral-ink)}
+.donar-note{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:.94rem;color:var(--muted);max-width:720px}
+.donar-note b{color:var(--coral-ink)}
 .donar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
 @media(max-width:900px){.donar-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.donar-grid{grid-template-columns:1fr}}
@@ -229,9 +229,6 @@ body.lb-open{overflow:hidden}
 .sum-row.total{border-bottom:0;font-size:1.15rem}
 .donar-btn{width:100%;justify-content:center;margin-top:16px;font-size:1.05rem}
 .donar-secure{font-size:.9rem;opacity:.88;margin:14px 0 0;text-align:center}
-.donar-alert{display:none;margin-top:16px;background:#fff;color:#263B47;border-radius:14px;padding:16px}
-.donar-alert.show{display:block}
-.donar-alert b{color:var(--coral-ink)}
 .donor-name{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--input-bg)}
 .donor-name:focus-within{border-color:var(--sky)}
 .donor-name input{border:0;outline:0;width:100%;min-height:48px;font-size:1.05rem;font-weight:600;color:var(--ink);background:transparent;font-family:inherit}

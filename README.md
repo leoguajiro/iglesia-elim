@@ -2,7 +2,7 @@
 
 Página de la Iglesia Pentecostal Elim, Quemado de Güines, Villa Clara, Cuba.
 Página oficial: https://iglesiaelimcuba.com/ (Cloudflare Pages, proyecto
-«iglesia-elim»; www redirige al raíz). Vista previa espejo:
+«iglesia-elim-cuba», conectado a este repo: cada push a main despliega solo; www redirige al raíz). Vista previa espejo:
 https://leoguajiro.github.io/iglesia-elim/ (GitHub Pages, mismo contenido;
 canonical/og/sitemap apuntan al dominio oficial).
 
@@ -14,7 +14,7 @@ canonical/og/sitemap apuntan al dominio oficial).
 - `eventos.js` — **el único lugar donde se añaden eventos** (ver abajo).
 - `estilos.css` — estilos compartidos por las tres páginas.
 - `comun.js` — comportamiento compartido (menú, tema, próximo servicio,
-  eventos, lightbox, versículo, donaciones en vista previa).
+  eventos, lightbox, versículo, donaciones reales con Stripe).
 - `idioma.js` — traducción ES/EN (español por defecto, botones ES | EN,
   también `?lang=en` / `?lang=es` en la dirección).
 - `assets/` — fotos JPG. `favicon.svg`, `robots.txt`, `sitemap.xml`, `404.html`.
@@ -58,35 +58,41 @@ archivos) o con un push git autenticado. Hasta entonces: JPG optimizados,
 - Binarios (fotos nuevas): subida manual por la web de GitHub (ver arriba).
 - Dominio oficial conectado el 2026-12-12: `canonical`, `og:url`,
   `og:image`, `twitter:image`, JSON-LD, `robots.txt` y `sitemap.xml`
-  apuntan a iglesiaelimcuba.com. Al publicar cambios de texto, desplegar
-  también en Cloudflare Pages (direct upload) para que oficial y previa
-  no se desincronicen.
+  apuntan a iglesiaelimcuba.com. Cloudflare Pages («iglesia-elim-cuba»)
+  está conectado a este repo: publicar en GitHub despliega solo en el
+  dominio oficial, sin subidas manuales.
 
-## Donaciones: VISTA PREVIA, no se cobra nada
+## Donaciones: reales, con Stripe Payment Links
 
-La sección Donar es solo una maqueta honesta: el botón dice «Probar vista
-previa — no se cobra» y no hay Stripe, Donorbox, Zelle ni claves en el repo.
-**Antes de cobrar de verdad hay que decidir y dejar por escrito:**
+Activadas por decisión de Leonardo el 2026-12-12. Sin vista previa, sin
+Zelle, sin Donorbox y sin claves secretas en el repo: solo enlaces públicos
+de pago de Stripe en `comun.js` (`STRIPE_LINK_UNICA` y
+`STRIPE_LINKS_MENSUAL`).
 
-1. **Receptor legal del dinero** (¿qué persona o entidad recibe?, ¿en qué
-   país?, ¿cuenta separada solo para esto?). Sin esto no se activa nada.
-2. Si las donaciones serían **deducibles de impuestos** o no, y qué texto
-   exacto se promete en la página (hoy no se promete deducibilidad).
-3. **Descriptor** que verá el donante en su estado de cuenta.
-4. **Comisiones** del procesador y quién las absorbe.
-5. **Vía para que la ayuda llegue a Cuba** y cómo se documenta.
-6. Recibos automáticos, portal para cancelar donaciones mensuales,
-   política de reembolsos, páginas de privacidad y términos, correo de
-   soporte en EE. UU., y antifraude (Radar/3-D Secure si es Stripe).
-7. Arquitectura: **Payment Links** (simple, sin servidor; menos control del
-   monto/proyecto) vs **Worker + Checkout** (control total de proyecto,
-   monto y mensual; hay que mantener el Worker y sus claves fuera del repo).
-   El botón actual no debe fingir un cobro en ningún caso intermedio.
+- **Única** (monto libre, mínimo $5):
+  https://donate.stripe.com/00wcN52xxdYYepdafu7IY00
+- **Mensual $25**: https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01
+- **Mensual**: por ahora solo $25 al mes; todos los montos mensuales del
+  formulario llevan a ese enlace y el texto bajo el botón lo dice con
+  claridad. Pendiente: crear enlaces mensuales de $10 / $50 / $100 cuando
+  Leonardo complete la verificación extra que Stripe pidió por correo.
+
+Datos que la página declara con honestidad (ES/EN): el dinero se recibe en
+una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la
+Iglesia Pentecostal Elim de Quemado de Güines, Cuba; descriptor en el estado
+de cuenta **IGLESIA ELIM CUBA**; por ahora **no deducible de impuestos** en
+EE. UU.; pago procesado por Stripe (tarjeta, Apple Pay, Google Pay) con
+recibo por correo; la mensual se cancela escribiendo a
+elimiglesiapentecostal@gmail.com; el nombre del donante no se publica, pero
+el procesador y el administrador ven los datos del pago. Los enlaces de
+Stripe llevan campos opcionales de Nombre y Proyecto. Registro de entradas
+y envíos a Cuba: lo lleva Muse para impuestos y transparencia; el resumen
+mensual de la página solo se rellena con datos reales.
 
 ## Checklist antes de dar por bueno un cambio
 
 - [ ] Se ve bien en móvil 360 px (sin desborde) y en escritorio.
 - [ ] Sin JavaScript el contenido se lee (eventos muestran aviso útil).
 - [ ] EN sin textos en español olvidados; ES por defecto; tema día por defecto.
-- [ ] Donaciones siguen en vista previa, sin cobro y sin Zelle.
+- [ ] Donaciones reales con Stripe: enlaces vigentes en `comun.js`, textos honestos ES/EN, sin Zelle ni claves en el repo.
 - [ ] Publicado en GitHub y verificado en vivo (200 en index/eventos/assets).

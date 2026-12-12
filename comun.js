@@ -1,6 +1,6 @@
 /* Iglesia Elim — comportamiento compartido por index.html y eventos.html.
    Menú, tema, revelar al bajar, próximo servicio, eventos, lightbox,
-   versículo del día y donaciones (VISTA PREVIA: no se cobra nada).
+   versículo del día y donaciones (enlaces de pago de Stripe).
    El idioma lo maneja idioma.js; aquí los textos se escriben en español
    y se vuelven a pintar cuando cambia el idioma (evento iglesia-lang). */
 (function () {
@@ -270,7 +270,17 @@
   }
   paintVerse();
 
-  /* ---------- Donar / Ayudar (VISTA PREVIA, sin cobros) ---------- */
+  /* ---------- Donar / Ayudar (pago seguro con Stripe) ---------- */
+  /* Enlaces de pago de Stripe. Única: monto libre, mínimo $5.
+     Mensual: $25 al mes por ahora (todos los montos mensuales van a
+     ese enlace; el texto bajo el botón lo dice con claridad). */
+  var STRIPE_LINK_UNICA = "https://donate.stripe.com/00wcN52xxdYYepdafu7IY00";
+  var STRIPE_LINKS_MENSUAL = {
+    10: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
+    25: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
+    50: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
+    100: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01"
+  };
   var donarBtn = $("donarBtn");
   if (donarBtn) {
     var MIN = 5, CONFIRM_OVER = 1000;
@@ -280,7 +290,7 @@
     function money(n) { return "$" + n.toFixed(2); }
     function amountError() {
       if (!isFinite(state.amount) || state.amount < MIN) {
-        return "Escribe un monto de $5 o más para probar la vista previa.";
+        return "Escribe un monto de $5 o más para donar.";
       }
       return "";
     }
@@ -364,13 +374,21 @@
       if (amountError()) { render(true); custom.focus(); return; }
       if (state.amount > CONFIRM_OVER && !state.bigConfirmed) {
         state.bigConfirmed = true;
-        errBox.textContent = t("Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para confirmar la vista previa.");
+        errBox.textContent = t("Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para continuar al pago seguro.");
         errBox.classList.add("show");
         return;
       }
-      var alertBox = $("donarAlert");
-      alertBox.classList.add("show");
-      scrollToEl(alertBox, { block: "nearest", behavior: "smooth" });
+      /* Mensual: por ahora $25 al mes para cualquier monto elegido;
+         el texto bajo el botón lo avisa antes de pagar. */
+      var link = state.freq === "Cada mes"
+        ? (STRIPE_LINKS_MENSUAL[state.amount] || STRIPE_LINKS_MENSUAL[25])
+        : STRIPE_LINK_UNICA;
+      if (!link) {
+        errBox.textContent = t("El enlace de pago aún no está conectado. Escríbenos a elimiglesiapentecostal@gmail.com.");
+        errBox.classList.add("show");
+        return;
+      }
+      window.location.href = link;
     });
     render(false);
     window.__donarRender = function () { render(false); };
