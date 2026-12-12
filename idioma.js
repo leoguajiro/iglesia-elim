@@ -333,9 +333,16 @@
     out = out.replace(/(\d+) fotos\b/g, "$1 photos");
     out = out.replace(/(\d+) foto\b/g, "$1 photo");
     out = out.replace(/ \/ mes\b/g, " / month");
+    /* Solo frases de varias palabras, con límites de palabra: una clave
+       corta suelta («Iglesia», «Donar») nunca debe romper un texto largo
+       que no casó exacto; esos textos se quedan en español, no a medias. */
     PHRASES.forEach(function (es) {
-      if (es.length < 4) return;
-      if (out.indexOf(es) !== -1) out = out.split(es).join(DICT[es]);
+      if (es.length < 12 || es.indexOf(" ") === -1) return;
+      if (out.indexOf(es) === -1) return;
+      var re = new RegExp("(^|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])" +
+        es.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") +
+        "(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])", "g");
+      out = out.replace(re, function (m, pre) { return pre + DICT[es]; });
     });
     return out;
   }

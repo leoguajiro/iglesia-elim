@@ -306,7 +306,10 @@
       var err = amountError();
       if (err) { errBox.textContent = t(err); errBox.classList.add("show"); }
       else { errBox.textContent = ""; errBox.classList.remove("show"); }
-      donarBtn.disabled = !!err;
+      donarBtn.setAttribute("aria-disabled", err ? "true" : "false");
+      donarBtn.href = state.freq === "Cada mes"
+        ? (STRIPE_LINKS_MENSUAL[state.amount] || STRIPE_LINKS_MENSUAL[25])
+        : STRIPE_LINK_UNICA;
       document.querySelectorAll(".amount-chip").forEach(function (c) {
         var active = Number(c.getAttribute("data-amount")) === state.amount && !custom.value;
         c.classList.toggle("active", active);
@@ -370,12 +373,13 @@
       donorName.disabled = state.anon;
       render(true);
     });
-    donarBtn.addEventListener("click", function () {
-      if (amountError()) { render(true); custom.focus(); return; }
+    donarBtn.addEventListener("click", function (ev) {
+      if (amountError()) { ev.preventDefault(); render(true); custom.focus(); return; }
       if (state.amount > CONFIRM_OVER && !state.bigConfirmed) {
         state.bigConfirmed = true;
         errBox.textContent = t("Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para continuar al pago seguro.");
         errBox.classList.add("show");
+        ev.preventDefault();
         return;
       }
       /* Mensual: enlace según monto (10/25/50/100); otro monto usa $25. */

@@ -98,3 +98,7 @@ mensual de la página solo se rellena con datos reales.
 - [ ] EN sin textos en español olvidados; ES por defecto; tema día por defecto.
 - [ ] Donaciones reales con Stripe: enlaces vigentes en `comun.js`, textos honestos ES/EN, sin Zelle ni claves en el repo.
 - [ ] Publicado en GitHub y verificado en vivo (200 en index/eventos/assets).
+
+
+## Caché (importante)
+Los includes de `estilos.css`, `idioma.js`, `comun.js` y `eventos.js` llevan versión (`?v=20261212-2`). En cada publicación que toque CSS o JS, sube la versión en `index.html` y `eventos.html`; si no, los teléfonos pueden quedarse con archivos viejos en caché (traducción a medias, botón de donar sin navegar).
