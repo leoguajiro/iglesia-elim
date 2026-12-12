@@ -290,8 +290,8 @@
     "Donar ahora": "Donate now",
     "Las donaciones se reciben en una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la Iglesia Pentecostal Elim de Quemado de Güines, Cuba. En tu estado de cuenta aparecerá IGLESIA ELIM CUBA. Por ahora no son deducibles de impuestos en EE. UU.":
       "Donations are received in a United States account administered by Leonardo Bernal in support of Iglesia Pentecostal Elim in Quemado de Güines, Cuba. IGLESIA ELIM CUBA will appear on your statement. For now they are not tax-deductible in the United States.",
-    "Pago seguro con Stripe. La donación mensual es de $25 al mes por ahora; en la página de pago confirmas antes de pagar. Se puede cancelar en cualquier momento escribiendo a elimiglesiapentecostal@gmail.com.":
-      "Secure payment with Stripe. Monthly giving is $25 per month for now; you confirm on the payment page before paying. It can be cancelled at any time by writing to elimiglesiapentecostal@gmail.com.",
+    "Pago seguro con Stripe. La donación mensual está disponible en $10, $25, $50 o $100 al mes; en la página de pago confirmas el monto final antes de pagar. Se puede cancelar en cualquier momento escribiendo a elimiglesiapentecostal@gmail.com.":
+      "Secure payment with Stripe. Monthly giving is available at $10, $25, $50, or $100 per month; on the payment page you confirm the final amount before paying. It can be cancelled at any time by writing to elimiglesiapentecostal@gmail.com.",
     "El enlace de pago aún no está conectado. Escríbenos a elimiglesiapentecostal@gmail.com.":
       "The payment link is not connected yet. Write to us at elimiglesiapentecostal@gmail.com.",
     "Escríbenos": "Write to us",

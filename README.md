@@ -71,11 +71,13 @@ de pago de Stripe en `comun.js` (`STRIPE_LINK_UNICA` y
 
 - **Única** (monto libre, mínimo $5):
   https://donate.stripe.com/00wcN52xxdYYepdafu7IY00
+- **Mensual $10**: https://buy.stripe.com/9B6aEX3BBf324OD73i7IY02
 - **Mensual $25**: https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01
-- **Mensual**: por ahora solo $25 al mes; todos los montos mensuales del
-  formulario llevan a ese enlace y el texto bajo el botón lo dice con
-  claridad. Pendiente: crear enlaces mensuales de $10 / $50 / $100 cuando
-  Leonardo complete la verificación extra que Stripe pidió por correo.
+- **Mensual $50**: https://buy.stripe.com/7sYfZh2xx1cc1Cr73i7IY03
+- **Mensual $100**: https://buy.stripe.com/dRm8wPegf8EEa8X0EU7IY04
+- **Mensual**: cada monto ($10 / $25 / $50 / $100) lleva a su propio
+  enlace; un monto personalizado distinto usa el de $25, y el texto bajo
+  el botón dice que en la página de pago se confirma el monto final.
 
 Datos que la página declara con honestidad (ES/EN): el dinero se recibe en
 una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la

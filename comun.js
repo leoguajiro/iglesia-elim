@@ -272,14 +272,14 @@
 
   /* ---------- Donar / Ayudar (pago seguro con Stripe) ---------- */
   /* Enlaces de pago de Stripe. Única: monto libre, mínimo $5.
-     Mensual: $25 al mes por ahora (todos los montos mensuales van a
-     ese enlace; el texto bajo el botón lo dice con claridad). */
+     Mensual: $10, $25, $50 o $100 al mes, cada monto con su enlace;
+     un monto personalizado distinto usa el de $25. */
   var STRIPE_LINK_UNICA = "https://donate.stripe.com/00wcN52xxdYYepdafu7IY00";
   var STRIPE_LINKS_MENSUAL = {
-    10: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
+    10: "https://buy.stripe.com/9B6aEX3BBf324OD73i7IY02",
     25: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
-    50: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01",
-    100: "https://donate.stripe.com/6oU9ATegfcUU4OD87m7IY01"
+    50: "https://buy.stripe.com/7sYfZh2xx1cc1Cr73i7IY03",
+    100: "https://buy.stripe.com/dRm8wPegf8EEa8X0EU7IY04"
   };
   var donarBtn = $("donarBtn");
   if (donarBtn) {
@@ -378,8 +378,7 @@
         errBox.classList.add("show");
         return;
       }
-      /* Mensual: por ahora $25 al mes para cualquier monto elegido;
-         el texto bajo el botón lo avisa antes de pagar. */
+      /* Mensual: enlace según monto (10/25/50/100); otro monto usa $25. */
       var link = state.freq === "Cada mes"
         ? (STRIPE_LINKS_MENSUAL[state.amount] || STRIPE_LINKS_MENSUAL[25])
         : STRIPE_LINK_UNICA;
