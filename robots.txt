@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leoguajiro.github.io/iglesia-elim/sitemap.xml
+Sitemap: https://iglesiaelimcuba.com/sitemap.xml

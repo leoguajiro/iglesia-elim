@@ -1,9 +1,10 @@
 # Iglesia Elim — página web
 
 Página de la Iglesia Pentecostal Elim, Quemado de Güines, Villa Clara, Cuba.
-Vista previa para revisión familiar: https://leoguajiro.github.io/iglesia-elim/
-La página oficial será https://iglesiaelimcuba.com/ (hoy muestra una página
-temporal «En construcción»; todavía NO está conectada a este repo).
+Página oficial: https://iglesiaelimcuba.com/ (Cloudflare Pages, proyecto
+«iglesia-elim»; www redirige al raíz). Vista previa espejo:
+https://leoguajiro.github.io/iglesia-elim/ (GitHub Pages, mismo contenido;
+canonical/og/sitemap apuntan al dominio oficial).
 
 ## Archivos
 
@@ -55,9 +56,11 @@ archivos) o con un push git autenticado. Hasta entonces: JPG optimizados,
 - Texto (HTML/CSS/JS/MD/SVG/TXT/XML): snapshot-push del conector GitHub,
   commits en español, y verificar en vivo con `curl` que responde 200.
 - Binarios (fotos nuevas): subida manual por la web de GitHub (ver arriba).
-- Al conectar iglesiaelimcuba.com: actualizar `canonical`, `og:url`,
-  `og:image`, `twitter:image`, JSON-LD, `robots.txt` y `sitemap.xml` a ese
-  dominio (hoy apuntan a la vista previa de github.io a propósito).
+- Dominio oficial conectado el 2026-12-12: `canonical`, `og:url`,
+  `og:image`, `twitter:image`, JSON-LD, `robots.txt` y `sitemap.xml`
+  apuntan a iglesiaelimcuba.com. Al publicar cambios de texto, desplegar
+  también en Cloudflare Pages (direct upload) para que oficial y previa
+  no se desincronicen.
 
 ## Donaciones: VISTA PREVIA, no se cobra nada
 
