@@ -243,6 +243,24 @@ html[data-theme="dark"] .donar-card .choose{color:var(--chip-ink)}
 .donar-alert{display:none;margin-top:16px;background:#fff;color:#263B47;border-radius:14px;padding:16px}
 .donar-alert.show{display:block}
 .donar-alert b{color:var(--coral-ink)}
+.donor-name{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--input-bg)}
+.donor-name:focus-within{border-color:var(--sky)}
+.donor-name input{border:0;outline:0;width:100%;min-height:48px;font-size:1.05rem;font-weight:600;color:var(--ink);background:transparent;font-family:inherit}
+.donor-name input::placeholder{color:var(--muted);font-weight:400}
+.donor-name input:disabled{opacity:.45}
+.anon-row{display:flex;align-items:center;gap:12px;margin-top:14px;background:var(--chip-bg);border-radius:14px;padding:14px 16px;cursor:pointer;font-weight:600}
+.anon-row input{width:22px;height:22px;accent-color:var(--sky-ink);flex:none}
+.anon-row small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+
+/* Transparencia */
+.transp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.transp-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.transp-grid{grid-template-columns:1fr}}
+.transp-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.transp-card h3{font-size:1.2rem;margin-bottom:8px}
+.transp-card p{color:var(--muted);font-size:.93rem;margin:0}
+.transp-card .transp-amount{font-size:1.5rem;font-weight:700;color:var(--coral-ink);margin-top:14px}
+.transp-card .transp-amount small{font-size:.8rem;color:var(--muted);font-weight:500}
 
 /* Contacto */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;margin-top:40px;align-items:start}
@@ -588,6 +606,10 @@ footer a:hover{color:var(--coral-ink)}
         <div class="pay-methods" role="group" aria-labelledby="donarPayLabel">
           <button type="button" class="pay-method active" data-method="Tarjeta / Apple Pay / Google Pay" aria-pressed="true">Tarjeta / Apple Pay / Google Pay<small>pago en línea, seguro</small></button>
         </div>
+
+        <p class="donar-label" id="donarNameLabel">Tu nombre <span style="font-weight:400;color:var(--muted)">(opcional)</span></p>
+        <label class="donor-name"><input id="donarName" type="text" placeholder="Tu nombre, si quieres que aparezca" aria-labelledby="donarNameLabel" autocomplete="name"></label>
+        <label class="anon-row"><input id="donarAnon" type="checkbox"><span>Quiero donar de forma anónima<small>Tu nombre no aparecerá en ningún lado. Solo Dios lo sabrá.</small></span></label>
       </div>
 
       <aside class="donar-summary reveal" aria-live="polite">
@@ -595,6 +617,7 @@ footer a:hover{color:var(--coral-ink)}
         <div class="sum-row"><span>Proyecto</span><strong id="sumProject">Comida para una familia</strong></div>
         <div class="sum-row"><span>Frecuencia</span><strong id="sumFreq">Una sola vez</strong></div>
         <div class="sum-row"><span>Forma de pago</span><strong id="sumMethod">Tarjeta / Apple Pay / Google Pay</strong></div>
+        <div class="sum-row"><span>Donante</span><strong id="sumDonor">Sin nombre</strong></div>
         <div class="sum-row total"><span>Donación</span><strong id="sumAmount">$25.00</strong></div>
         <button class="btn btn-coral donar-btn" id="donarBtn" type="button">Donar $25.00</button>
         <p class="donar-secure">Vista previa: todavía no se cobra nada. Pago seguro con tarjeta, Apple Pay o Google Pay.</p>
@@ -603,6 +626,49 @@ footer a:hover{color:var(--coral-ink)}
           La sección de donaciones aún no está conectada a ninguna cuenta de pago, así que no se cobró nada. Cuando esté lista, este mismo botón funcionará de verdad.
         </div>
       </aside>
+    </div>
+  </div>
+</section>
+
+<section id="transparencia">
+  <div class="wrap">
+    <p class="kicker">Transparencia</p>
+    <h2>Cómo se usó tu ayuda</h2>
+    <div class="rule"></div>
+    <p class="lead">Cada mes publicaremos aquí un resumen sencillo: cuánto se recibió, en qué se gastó y a cuántas personas se pudo ayudar, con fotos de la obra. Así puedes ver que tu ayuda llegó de verdad.</p>
+    <p class="preview-note"><b>Vista previa:</b> así se verá el resumen mensual cuando las donaciones estén activas. Los montos de abajo son solo un ejemplo, todavía no son datos reales.</p>
+
+    <div class="transp-grid">
+      <article class="transp-card reveal">
+        <h3>Comida para familias</h3>
+        <p>Alimentos preparados y entregados a familias de la comunidad.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
+      <article class="transp-card reveal">
+        <h3>Café con Jesús</h3>
+        <p>Café, conversación y oración con personas de la comunidad.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
+      <article class="transp-card reveal">
+        <h3>Ropa y calzado</h3>
+        <p>Ropa y zapatos reunidos, clasificados y entregados.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
+      <article class="transp-card reveal">
+        <h3>Ayuda a ancianos</h3>
+        <p>Comida, artículos básicos y acompañamiento a personas mayores.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
+      <article class="transp-card reveal">
+        <h3>Ayuda a niños</h3>
+        <p>Útiles, meriendas y materiales para los niños.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
+      <article class="transp-card reveal">
+        <h3>Donde más se necesitó</h3>
+        <p>La necesidad más urgente atendida durante el mes.</p>
+        <p class="transp-amount">$— <small>ejemplo del mes</small></p>
+      </article>
     </div>
   </div>
 </section>
@@ -753,8 +819,10 @@ document.getElementById("newsForm").addEventListener("submit", function(e){
 
 /* Donar / Ayudar (vista previa, sin cobros) */
 (function(){
-  var state = {project:"Comida para una familia", amount:25, freq:"Una sola vez", method:"Tarjeta / Apple Pay / Google Pay"};
+  var state = {project:"Comida para una familia", amount:25, freq:"Una sola vez", method:"Tarjeta / Apple Pay / Google Pay", donor:"", anon:false};
   var custom = document.getElementById("donarCustom");
+  var donorName = document.getElementById("donarName");
+  var donorAnon = document.getElementById("donarAnon");
   function money(n){ return "$" + n.toFixed(2); }
   function render(){
     var suffix = state.freq === "Cada mes" ? " / mes" : "";
@@ -762,6 +830,7 @@ document.getElementById("newsForm").addEventListener("submit", function(e){
     document.getElementById("sumProject").textContent = state.project;
     document.getElementById("sumFreq").textContent = state.freq;
     document.getElementById("sumMethod").textContent = state.method;
+    document.getElementById("sumDonor").textContent = state.anon ? "Anónimo" : (state.donor.trim() ? state.donor.trim() : "Sin nombre");
     document.getElementById("sumAmount").textContent = money(state.amount) + suffix;
     document.getElementById("donarBtn").textContent = "Donar " + money(state.amount) + (state.freq === "Cada mes" ? " cada mes" : "");
     document.querySelectorAll(".amount-chip").forEach(function(c){
@@ -805,6 +874,15 @@ document.getElementById("newsForm").addEventListener("submit", function(e){
   custom.addEventListener("input", function(){
     var v = parseFloat(custom.value);
     if (v > 0) state.amount = v;
+    render();
+  });
+  donorName.addEventListener("input", function(){
+    state.donor = donorName.value;
+    render();
+  });
+  donorAnon.addEventListener("change", function(){
+    state.anon = donorAnon.checked;
+    donorName.disabled = state.anon;
     render();
   });
   document.querySelectorAll(".pay-method").forEach(function(m){
