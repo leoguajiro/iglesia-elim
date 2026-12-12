@@ -2,8 +2,9 @@
    Para añadir un evento nuevo: copia un bloque {...} , pégalo al
    principio de la lista, cambia id, titulo, fecha, descripcion,
    portada y fotos. Las fotos van en la carpeta assets/ .
+   Recuerda añadir título, descripción y captions al diccionario de idioma.js.
    fecha: escribe la fecha como quieras, por ejemplo "6 de diciembre de 2026".
-   Si no sabes la fecha todavía, déjala en "" y saldrá "Fecha por confirmar".
+   Si no sabes la fecha todavía, déjala en "" y no se muestra fecha.
    portada: la foto que se ve en la tarjeta de la pantalla principal.
    fotos: todas las fotos de ese evento, en el orden en que quieres verlas.
 */

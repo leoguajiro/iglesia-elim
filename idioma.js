@@ -1,8 +1,11 @@
 /* Idioma ES/EN — Iglesia Elim.
-   Español por defecto. El botón #langBtn (ES | EN) cambia toda la
-   página a inglés y guarda la preferencia en localStorage
-   (iglesia-elim-lang), igual en index.html y eventos.html.
-   El español original de cada nodo se guarda para poder volver. */
+   Español por defecto. Los botones ES | EN cambian toda la página a
+   inglés y guardan la preferencia en localStorage (iglesia-elim-lang),
+   igual en index.html y eventos.html. También acepta ?lang=en / ?lang=es
+   en la dirección (manda sobre lo guardado, sin guardarlo).
+   REGLA DEL DICCIONARIO: todo texto visible nuevo en español necesita su
+   entrada aquí, con el texto EXACTO tal como sale en la página. El nombre
+   del donante (#sumDonor) nunca se traduce. Ver README.md. */
 (function () {
   "use strict";
 
@@ -28,20 +31,18 @@
     /* Hero */
     "«…doce fuentes de agua y setenta palmeras…»": "“…twelve springs of water and seventy palm trees…”",
     "Éxodo 15:27": "Exodus 15:27",
-    "Ver horarios de servicios": "See service times",
     "Congregación de la Iglesia Elim reunida en el templo": "Elim Church congregation gathered in the sanctuary",
 
     /* Nosotros */
     "Pastores Alejandro García & Gretel Mozas": "Pastors Alejandro García & Gretel Mozas",
-    "Pastores de la iglesia desde el 10 de abril de 2024": "Pastors of the church since April 10, 2024",
-    "Pastores Alejandro García y Gretel Mozas con su familia en la iglesia": "Pastors Alejandro García and Gretel Mozas with their family at church",
+    "El templo Elim en Quemado de Güines": "The Elim temple in Quemado de Güines",
     "Una casa de fe con las puertas abiertas": "A house of faith with open doors",
     "La Iglesia Pentecostal Elim sirve a la comunidad de Quemado de Güines desde el 16 de agosto de 1994. Somos una familia de fe que se reúne para adorar, orar y escuchar la Palabra de Dios, y que también sale a ayudar a los necesitados, llevando alimentos y acompañamiento a quienes más lo necesitan.":
       "Iglesia Pentecostal Elim has served the community of Quemado de Güines since August 16, 1994. We are a family of faith that gathers to worship, pray, and hear the Word of God, and that also goes out to help those in need, bringing food and companionship to those who need it most.",
     "Hoy la iglesia es pastoreada por Alejandro García y Gretel Mozas, quienes continúan la obra que comenzaron los pastores fundadores hace más de tres décadas. Si estás buscando un lugar donde acercarte a Dios, aquí tienes un hogar.":
       "Today the church is pastored by Alejandro García and Gretel Mozas, who carry on the work the founding pastors began more than three decades ago. If you are looking for a place to draw near to God, you have a home here.",
     "Año de fundación": "Year founded",
-    "Etapas pastorales": "Pastoral seasons",
+    "Etapas pastorales": "Pastoral terms",
     "Servicios cada semana": "Services each week",
 
     /* Pastores */
@@ -98,16 +99,6 @@
     "Interior del templo Elim": "Inside the Elim temple",
 
     /* Esta semana */
-    "Esta semana en Elim": "This week at Elim",
-    "Nuestras reuniones semanales son el corazón de la iglesia. Para actividades especiales, vigilias o celebraciones, escríbenos por WhatsApp y te confirmamos fecha y hora.":
-      "Our weekly gatherings are the heart of the church. For special activities, vigils, or celebrations, message us on WhatsApp and we will confirm the date and time.",
-    "Sábado": "Saturday",
-    "5:00 a. m.": "5:00 a.m.",
-    "Servicio de la mañana (hasta las 10:00 a. m.)": "Morning service (until 10:00 a.m.)",
-    "Domingo": "Sunday",
-    "Servicio principal para toda la familia": "Main service for the whole family",
-    "3:00 / 8:00 p. m.": "3:00 / 8:00 p.m.",
-    "Reunión entre semana — confirma el horario": "Midweek gathering — please confirm the time",
 
     /* Ministerios */
     "Servimos juntos": "We serve together",
@@ -132,19 +123,17 @@
 
     /* Donar / Ayudar */
     "Donar / Ayudar": "Give / Help",
-    "Ayudar también es sembrar": "Helping is also sowing",
+    "Ayudar también es sembrar": "Your gift is a seed",
     "«Dios ama al dador alegre» (2 Corintios 9:7). Escoge un proyecto, el monto que puedas y si quieres ayudar una sola vez o cada mes.":
       "“God loves a cheerful giver” (2 Corinthians 9:7). Choose a project, the amount you can give, and whether you would like to help once or every month.",
     "Vista previa:": "Preview:",
-    "esta sección todavía no está conectada a ninguna cuenta de pago. Puedes probar cómo funcionaría, pero":
-      "this section is not connected to any payment account yet. You can try out how it would work, but",
     "no se cobra nada": "nothing will be charged",
     "Comida para una familia": "Food for a family",
     "Ayuda a preparar alimentos y llevarlos a una familia que lo necesita.":
       "Help prepare meals and bring them to a family in need.",
     "sugerido": "suggested",
-    "Escogido ✓": "Chosen ✓",
-    "Escoger": "Choose",
+    "Seleccionado ✓": "Selected ✓",
+    "Seleccionar": "Select",
     "Café con Jesús": "Café con Jesús (Coffee with Jesus)",
     "Apoya el café gratuito, la conversación y la oración con personas de la comunidad.":
       "Support free coffee, conversation, and prayer with people in the community.",
@@ -161,19 +150,18 @@
     "La iglesia usa la ayuda en la necesidad más urgente de ese momento.":
       "The church uses the gift for the most urgent need at that moment.",
     "¿Cada cuánto?": "How often?",
-    "Una sola vez": "One time",
+    "Una sola vez": "One-time",
     "Cada mes": "Every month",
     "Monto": "Amount",
     "Otro monto, el que puedas": "Another amount, whatever you can",
     "Forma de pago": "Payment method",
     "Tarjeta / Apple Pay / Google Pay": "Card / Apple Pay / Google Pay",
-    "pago en línea, seguro": "secure online payment",
     "Tu nombre": "Your name",
     "(opcional)": "(optional)",
-    "Tu nombre, si quieres que aparezca": "Your name, if you would like it to appear",
+    "Tu nombre (opcional)": "Your name (optional)",
     "Quiero donar de forma anónima": "I want to give anonymously",
-    "Tu nombre no aparecerá en ningún lado. Solo Dios lo sabrá.":
-      "Your name will not appear anywhere. Only God will know.",
+    "Tu nombre no se publicará. Cuando las donaciones se activen, el procesador de pago y la persona administradora verán los datos del pago para procesarlo y enviarte el recibo.":
+      "Your name will not be published. When giving is activated, the payment processor and the administrator will see the payment details to process it and send you a receipt.",
     "Resumen": "Summary",
     "Proyecto": "Project",
     "Frecuencia": "Frequency",
@@ -181,39 +169,28 @@
     "Sin nombre": "No name",
     "Anónimo": "Anonymous",
     "Donación": "Donation",
-    "Vista previa: todavía no se cobra nada. Pago seguro con tarjeta, Apple Pay o Google Pay.":
-      "Preview: nothing is charged yet. Secure payment by card, Apple Pay, or Google Pay.",
     "Esto es solo una vista previa.": "This is only a preview.",
     "La sección de donaciones aún no está conectada a ninguna cuenta de pago, así que no se cobró nada. Cuando esté lista, este mismo botón funcionará de verdad.":
       "The giving section is not connected to any payment account yet, so nothing was charged. When it is ready, this same button will work for real.",
 
     /* Transparencia */
     "Transparencia": "Transparency",
-    "Cómo se usó tu ayuda": "How your gift was used",
-    "Cada mes publicaremos aquí un resumen sencillo: cuánto se recibió, en qué se gastó y a cuántas personas se pudo ayudar, con fotos de la obra. Así puedes ver que tu ayuda llegó de verdad.":
-      "Each month we will post a simple summary here: how much was received, what it was spent on, and how many people were helped, with photos of the work. That way you can see that your gift truly arrived.",
-    "así se verá el resumen mensual cuando las donaciones estén activas. Los montos de abajo son solo un ejemplo, todavía no son datos reales.":
-      "this is how the monthly summary will look once giving is active. The amounts below are only an example; they are not real figures yet.",
-    "Comida para familias": "Food for families",
-    "Alimentos preparados y entregados a familias de la comunidad.":
-      "Meals prepared and delivered to families in the community.",
-    "ejemplo del mes": "example for the month",
-    "Café, conversación y oración con personas de la comunidad.":
-      "Coffee, conversation, and prayer with people in the community.",
-    "Ropa y zapatos reunidos, clasificados y entregados.":
-      "Clothing and shoes gathered, sorted, and given away.",
-    "Comida, artículos básicos y acompañamiento a personas mayores.":
-      "Food, basic supplies, and companionship for older people.",
-    "Útiles, meriendas y materiales para los niños.":
-      "School supplies, snacks, and materials for the children.",
-    "Donde más se necesitó": "Where it was needed most",
-    "La necesidad más urgente atendida durante el mes.":
-      "The most urgent need met during the month.",
+    "Cómo se usará tu ayuda": "How your gift will be used",
+    "Cuando las donaciones estén activas, publicaremos aquí cada mes un resumen sencillo: cuánto se recibió, en qué se usó y a cuántas personas se pudo ayudar, con fotos de la obra.":
+      "Once giving is active, we will post a simple monthly summary here: how much was received, what it was used for, and how many people were helped, with photos of the work.",
+    "Ejemplo de resumen mensual": "Example monthly summary",
+    "así se verá el resumen cuando las donaciones estén activas. Todavía no hay datos reales.":
+      "this is how the summary will look once giving is active. There are no real figures yet.",
+    "Recibido en el mes": "Received this month",
+    "Usado en comida, café, ropa, ancianos y niños": "Used for food, coffee, clothing, seniors, and children",
+    "Personas ayudadas": "People helped",
+    "Tu elección de proyecto indica tu preferencia. Si esa necesidad ya está cubierta, la ayuda podrá usarse en otra necesidad parecida de la iglesia.":
+      "Your project choice shows your preference. If that need is already covered, your gift may be used for another similar need of the church.",
 
     /* Contacto */
     "Visítanos o escríbenos": "Visit us or write to us",
     "Dirección": "Address",
-    "Teléfonos / WhatsApp": "Phones / WhatsApp",
+    "Teléfonos / WhatsApp": "Phone / WhatsApp",
     "Correo de la iglesia": "Church email",
     "Escribir por WhatsApp": "Message us on WhatsApp",
     "Abrir en mapas": "Open in Maps",
@@ -223,12 +200,6 @@
     /* Pie de página y noticias */
     "Desde 1994, una casa de fe para la comunidad.": "Since 1994, a house of faith for the community.",
     "Secciones": "Sections",
-    "Recibe noticias": "Get church news",
-    "Déjanos tu correo y te escribiremos con avisos de la iglesia.":
-      "Leave us your email and we will write to you with church news.",
-    "tu@correo.com": "you@email.com",
-    "Tu correo electrónico": "Your email address",
-    "Suscribirme": "Subscribe",
 
     /* Versículos del día */
     "Versículo del día: «Este es el día que hizo Jehová; nos gozaremos y alegraremos en él». — Salmo 118:24":
@@ -292,11 +263,65 @@
     "Los más pequeños también tienen su espacio para cantar, aprender de la Biblia y crecer en la fe, y la iglesia ora unos por otros.":
       "The little ones also have their own space to sing, learn from the Bible, and grow in faith, and the church prays for one another.",
 
-    /* Metadatos */
-    "Iglesia Pentecostal Elim en Quemado de Güines, Villa Clara, Cuba. Horarios de servicios, historia desde 1994, galería, ministerios y contacto. Pastores Alejandro García y Gretel Mozas.":
-      "Iglesia Pentecostal Elim in Quemado de Güines, Villa Clara, Cuba. Service times, history since 1994, gallery, ministries, and contact. Pastors Alejandro García and Gretel Mozas.",
-    "Una casa de fe en Quemado de Güines, Villa Clara. Servicios sábados, domingos y martes. Todos son bienvenidos.":
-      "A house of faith in Quemado de Güines, Villa Clara. Services on Saturdays, Sundays, and Tuesdays. Everyone is welcome."
+    /* Textos nuevos: hero, servicios, donación, pie, eventos */
+    "Saltar al contenido": "Skip to content",
+    "Iglesia Elim": "Elim Church",
+    "Iglesia": "Church",
+    "✝ Iglesia Pentecostal Elim": "✝ Elim Pentecostal Church",
+    "Una familia de fe en Quemado de Güines: adoramos, oramos y servimos a nuestra comunidad desde 1994. Ven tal como eres.":
+      "A family of faith in Quemado de Güines: we worship, pray, and serve our community since 1994. Come just as you are.",
+    "Sábados 5:00 a. m. · Domingos 9:00 a. m. · Martes 3:00 o 8:00 p. m.":
+      "Saturdays 5:00 a.m. · Sundays 9:00 a.m. · Tuesdays 3:00 or 8:00 p.m.",
+    "Visítanos": "Visit us",
+    "Ayudar": "Give",
+    "Fachada del templo de la Iglesia Pentecostal Elim en Quemado de Güines":
+      "Front of the Elim Pentecostal Church temple in Quemado de Güines",
+    "Por dentro": "Inside",
+    "Quemado de Güines, Villa Clara, Cuba": "Quemado de Güines, Villa Clara, Cuba",
+    "Reunión entre semana para seguir creciendo en la fe.": "Midweek gathering to keep growing in faith.",
+    "Confirma el horario de este martes por WhatsApp": "Confirm this Tuesday's time on WhatsApp",
+    "Dirección:": "Address:",
+    "Cómo llegar": "Get directions",
+    "Para actividades especiales, vigilias o celebraciones, escríbenos por WhatsApp y te confirmamos fecha y hora.":
+      "For special activities, vigils, or celebrations, message us on WhatsApp and we will confirm the date and time.",
+    "Activa JavaScript para ver las fotos aquí, o entra a la": "Turn on JavaScript to see the photos here, or go to the",
+    "página de eventos": "events page",
+    "todavía no se reciben donaciones en línea. Esta sección no está conectada a ninguna cuenta de pago y":
+      "online giving is not open yet. This section is not connected to any payment account and",
+    "Aún no se ha definido quién recibirá los fondos cuando se active.":
+      "Who will receive the funds once it opens has not been decided yet.",
+    "Cuando se active: tarjeta, Apple Pay o Google Pay.": "When it opens: card, Apple Pay, or Google Pay.",
+    "Monto mínimo $5.": "Minimum amount $5.",
+    "Escribe un monto de $5 o más para probar la vista previa.": "Enter an amount of $5 or more to try the preview.",
+    "Ese monto es mayor de $1,000. Revisa que sea correcto y pulsa el botón otra vez para confirmar la vista previa.":
+      "That amount is over $1,000. Please check it is correct and press the button again to confirm the preview.",
+    "Probar vista previa — no se cobra": "Try the preview — no charge",
+    "Vista previa — no se cobra nada. Todavía no se reciben donaciones en línea.":
+      "Preview — nothing is charged. Online giving is not open yet.",
+    "Escríbenos": "Write to us",
+    "Para avisos, horarios o pedir oración, escríbenos directamente. Te respondemos por el mismo medio.":
+      "For news, service times, or prayer requests, write to us directly. We reply the same way.",
+    "Índice de eventos": "Events index",
+    "Ver foto en grande": "View photo larger",
+    "Volver arriba ↑": "Back to top ↑",
+    "Para ver las fotos de cada evento activa JavaScript. Nuestros eventos: Servicio de Bautismo, Café con Jesús, Bautismo en el mar, Alabanza y adoración, Niños y oración.":
+      "Turn on JavaScript to see the photos from each event. Our events: Baptism Service, Café con Jesús (Coffee with Jesus), Baptism in the sea, Worship, Children and prayer.",
+    "Pronto compartiremos fotos de nuestros eventos. Escríbenos por WhatsApp para saber más.":
+      "We will share photos from our events soon. Message us on WhatsApp to learn more.",
+    "foto": "photo",
+    "fotos": "photos",
+
+    /* Metadatos y títulos */
+    "Iglesia Pentecostal Elim — Quemado de Güines, Cuba": "Elim Pentecostal Church — Quemado de Güines, Cuba",
+    "Iglesia Pentecostal Elim en Quemado de Güines, Cuba. Servicios sábados, domingos y martes, historia desde 1994, eventos, ministerios y contacto.":
+      "Elim Pentecostal Church in Quemado de Güines, Cuba. Services on Saturdays, Sundays, and Tuesdays, history since 1994, events, ministries, and contact.",
+    "Fotos de los eventos de la Iglesia Pentecostal Elim en Quemado de Güines, Cuba: bautismos, Café con Jesús, alabanza, niños y oración.":
+      "Photos from events at Elim Pentecostal Church in Quemado de Güines, Cuba: baptisms, Café con Jesús (Coffee with Jesus), worship, children, and prayer.",
+    "Página no encontrada — Iglesia Pentecostal Elim": "Page not found — Elim Pentecostal Church",
+    "Página no encontrada": "Page not found",
+    "La página que buscas no existe o cambió de dirección.": "The page you are looking for does not exist or has moved.",
+    "Volver a la página principal": "Back to the home page",
+    "Ver eventos": "See events"
   };
 
   /* Frases para textos compuestos (resumen, fechas con lugar, captions…) */
@@ -309,8 +334,6 @@
       return s.replace(trimmed, DICT[trimmed]);
     }
     var out = s;
-    out = out.replace(/^(\s*)Donar (\$[\d.]+) cada mes(\s*)$/, "$1Give $2 monthly$3");
-    out = out.replace(/^(\s*)Donar (\$[\d.]+)(\s*)$/, "$1Give $2$3");
     out = out.replace(/(\d+) fotos\b/g, "$1 photos");
     out = out.replace(/(\d+) foto\b/g, "$1 photo");
     out = out.replace(/ \/ mes\b/g, " / month");
@@ -323,8 +346,10 @@
 
   var lang = "es";
   try {
+    var fromUrl = new URLSearchParams(window.location.search).get("lang");
     var saved = window.localStorage.getItem("iglesia-elim-lang");
-    if (saved === "en" || saved === "es") lang = saved;
+    if (fromUrl === "en" || fromUrl === "es") lang = fromUrl;
+    else if (saved === "en" || saved === "es") lang = saved;
   } catch (e) { /* localStorage no disponible: español por defecto */ }
 
   var originals = new Map();       /* nodo de texto -> español original */
@@ -337,7 +362,7 @@
     while (p) {
       var tag = (p.tagName || "").toLowerCase();
       if (tag === "script" || tag === "style") return false;
-      if (p.id === "langBtn") return false;
+      if (p.id === "langBtn" || p.id === "sumDonor") return false;
       p = p.parentNode;
     }
     return true;
@@ -375,6 +400,7 @@
 
   function applyAll() {
     applying = true;
+    try {
     document.documentElement.setAttribute("lang", lang);
     walkText(document.documentElement, applyToTextNode);
     document.querySelectorAll("*").forEach(applyToAttrs);
@@ -388,13 +414,17 @@
       btn.setAttribute("aria-label",
         lang === "en" ? "Change language / Cambiar idioma" : "Cambiar idioma / Change language");
     }
-    applying = false;
+    } finally {
+      applying = false;
+      document.documentElement.classList.remove("lang-pending");
+    }
   }
 
   function setLang(next) {
     lang = next === "en" ? "en" : "es";
     try { window.localStorage.setItem("iglesia-elim-lang", lang); } catch (e) {}
     applyAll();
+    document.dispatchEvent(new CustomEvent("iglesia-lang", { detail: { lang: lang } }));
   }
 
   /* Textos dinámicos (resumen de donación, lightbox…): si el JS de la
@@ -402,6 +432,7 @@
   var observer = new MutationObserver(function (mutations) {
     if (applying) return;
     applying = true;
+    try {
     mutations.forEach(function (m) {
       if (m.type === "characterData") {
         var node = m.target;
@@ -438,18 +469,17 @@
         applyToAttrs(el);
       }
     });
-    applying = false;
+    } finally {
+      applying = false;
+    }
   });
 
   function init() {
-    var btn = document.getElementById("langBtn");
-    if (btn) {
-      btn.addEventListener("click", function (e) {
-        var span = e.target.closest("[data-lang]");
-        setLang(span ? span.getAttribute("data-lang") : (lang === "es" ? "en" : "es"));
-      });
-    }
+    document.querySelectorAll(".lang-btn").forEach(function (b) {
+      b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+    });
     applyAll();
+    document.dispatchEvent(new CustomEvent("iglesia-lang", { detail: { lang: lang } }));
     observer.observe(document.documentElement, {
       subtree: true, childList: true, characterData: true,
       attributes: true, attributeFilter: ATTRS
