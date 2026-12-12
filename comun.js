@@ -284,7 +284,7 @@
   var donarBtn = $("donarBtn");
   if (donarBtn) {
     var MIN = 5, CONFIRM_OVER = 1000;
-    var state = { project: "Comida para una familia", amount: 25, freq: "Una sola vez", donor: "", anon: false, bigConfirmed: false };
+    var state = { project: "", amount: 25, freq: "Una sola vez", donor: "", anon: false, bigConfirmed: false };
     var custom = $("donarCustom"), donorName = $("donarName"), donorAnon = $("donarAnon");
     var errBox = $("donarError"), status = $("donarStatus");
     function money(n) { return "$" + n.toFixed(2); }
@@ -297,8 +297,8 @@
     function render(announce) {
       var en = lang() === "en";
       var suffix = state.freq === "Cada mes" ? (en ? " / month" : " / mes") : "";
-      $("donarProject").textContent = t(state.project);
-      $("sumProject").textContent = t(state.project);
+      $("donarProject").textContent = t(state.project || "Elige un proyecto");
+      $("sumProject").textContent = t(state.project || "Elige un proyecto");
       $("sumFreq").textContent = t(state.freq);
       /* #sumDonor NO se traduce por diccionario: el nombre va tal cual. */
       $("sumDonor").textContent = state.anon ? t("Anónimo") : (state.donor.trim() ? state.donor.trim() : t("Sin nombre"));
@@ -306,17 +306,17 @@
       var err = amountError();
       if (err) { errBox.textContent = t(err); errBox.classList.add("show"); }
       else { errBox.textContent = ""; errBox.classList.remove("show"); }
-      donarBtn.setAttribute("aria-disabled", err ? "true" : "false");
-      donarBtn.href = state.freq === "Cada mes"
+      donarBtn.setAttribute("aria-disabled", (err || !state.project) ? "true" : "false");
+      donarBtn.href = !state.project ? "#donarGrid" : (state.freq === "Cada mes"
         ? (STRIPE_LINKS_MENSUAL[state.amount] || STRIPE_LINKS_MENSUAL[25])
-        : STRIPE_LINK_UNICA;
+        : STRIPE_LINK_UNICA);
       document.querySelectorAll(".amount-chip").forEach(function (c) {
         var active = Number(c.getAttribute("data-amount")) === state.amount && !custom.value;
         c.classList.toggle("active", active);
         c.setAttribute("aria-pressed", active ? "true" : "false");
       });
       if (announce && status) {
-        status.textContent = t(state.project) + " · " +
+        status.textContent = t(state.project || "Elige un proyecto") + " · " +
           (isFinite(state.amount) ? money(state.amount) : "") + suffix + " · " + t(state.freq);
       }
     }
@@ -335,8 +335,11 @@
         state.bigConfirmed = false;
         custom.value = "";
         render(true);
-        if (window.innerWidth <= 820) {
-          scrollToEl($("donarPanel"), { behavior: "smooth", block: "start" });
+        var panel = $("donarPanel");
+        var rect = panel ? panel.getBoundingClientRect() : null;
+        var panelVisible = rect && rect.top >= 0 && rect.top < window.innerHeight;
+        if (!panelVisible) {
+          scrollToEl(panel, { behavior: "smooth", block: "start" });
         }
       });
     });
@@ -374,6 +377,13 @@
       render(true);
     });
     donarBtn.addEventListener("click", function (ev) {
+      if (!state.project) {
+        ev.preventDefault();
+        errBox.textContent = t("Primero elige un proyecto para continuar.");
+        errBox.classList.add("show");
+        scrollToEl($("donarGrid"), { behavior: "smooth", block: "start" });
+        return;
+      }
       if (amountError()) { ev.preventDefault(); render(true); custom.focus(); return; }
       if (state.amount > CONFIRM_OVER && !state.bigConfirmed) {
         state.bigConfirmed = true;

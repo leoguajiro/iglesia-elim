@@ -25,10 +25,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=20261212-3">
-<script src="eventos.js?v=20261212-3" defer></script>
-<script src="comun.js?v=20261212-3" defer></script>
-<script src="idioma.js?v=20261212-3" defer></script>
+<link rel="stylesheet" href="estilos.css?v=20261212-4">
+<script src="eventos.js?v=20261212-4" defer></script>
+<script src="comun.js?v=20261212-4" defer></script>
+<script src="idioma.js?v=20261212-4" defer></script>
 <script>
 /* Antes de pintar: tema guardado (día por defecto), idioma guardado sin
    parpadeo y clase js para que sin JS todo el contenido se vea. */
@@ -258,11 +258,11 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
     <p class="donar-note">Las donaciones se reciben en una cuenta en Estados Unidos administrada por Leonardo Bernal en apoyo a la Iglesia Pentecostal Elim de Quemado de Güines, Cuba. En tu estado de cuenta aparecerá IGLESIA ELIM CUBA. Por ahora no son deducibles de impuestos en EE. UU.</p>
 
     <div class="donar-grid" id="donarGrid">
-      <button class="donar-card selected reveal" type="button" data-project="Comida para una familia" data-amount="25" aria-pressed="true">
+      <button class="donar-card reveal" type="button" data-project="Comida para una familia" data-amount="25" aria-pressed="false">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M5 11c0 5 3 8 7 8s7-3 7-8M8 7c1-2 3-3 4-3s3 1 4 3"/></svg></span>
         <span class="card-title">Comida para una familia</span>
         <p>Ayuda a preparar alimentos y llevarlos a una familia que lo necesita.</p>
-        <span class="amount-row"><span class="amount">$25 <small>sugerido</small></span><span class="choose">Seleccionado ✓</span></span>
+        <span class="amount-row"><span class="amount">$25 <small>sugerido</small></span><span class="choose">Seleccionar</span></span>
       </button>
       <button class="donar-card reveal" type="button" data-project="Café con Jesús" data-amount="10" aria-pressed="false">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h2a3 3 0 0 1 0 6h-2M8 3v3M12 3v3"/></svg></span>
@@ -298,7 +298,7 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
 
     <div class="donar-layout">
       <div class="donar-panel reveal" id="donarPanel">
-        <h3 id="donarProject">Comida para una familia</h3>
+        <h3 id="donarProject">Elige un proyecto</h3>
 
         <p class="donar-label" id="donarFreqLabel">¿Cada cuánto?</p>
         <div class="seg" role="group" aria-labelledby="donarFreqLabel">
@@ -327,11 +327,11 @@ setTimeout(function(){if(!window.__revealOk){document.querySelectorAll('.reveal'
 
       <aside class="donar-summary reveal">
         <h3>Resumen</h3>
-        <div class="sum-row"><span>Proyecto</span><strong id="sumProject">Comida para una familia</strong></div>
+        <div class="sum-row"><span>Proyecto</span><strong id="sumProject">Elige un proyecto</strong></div>
         <div class="sum-row"><span>Frecuencia</span><strong id="sumFreq">Una sola vez</strong></div>
         <div class="sum-row"><span>Donante</span><strong id="sumDonor">Sin nombre</strong></div>
         <div class="sum-row total"><span>Donación</span><strong id="sumAmount">$25.00</strong></div>
-        <a class="btn btn-coral donar-btn" id="donarBtn" href="https://donate.stripe.com/00wcN52xxdYYepdafu7IY00">Donar ahora</a>
+        <a class="btn btn-coral donar-btn" id="donarBtn" href="#donarGrid" aria-disabled="true">Donar ahora</a>
         <p class="sr-only" id="donarStatus" aria-live="polite"></p>
         <p class="donar-secure">Pago seguro con Stripe. La donación mensual está disponible en $10, $25, $50 o $100 al mes; en la página de pago confirmas el monto final antes de pagar. Se puede cancelar en cualquier momento escribiendo a elimiglesiapentecostal@gmail.com.</p>
       </aside>

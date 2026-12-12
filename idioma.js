@@ -130,6 +130,8 @@
     "Ayuda a preparar alimentos y llevarlos a una familia que lo necesita.":
       "Help prepare meals and bring them to a family in need.",
     "sugerido": "suggested",
+    "Elige un proyecto": "Choose a project",
+    "Primero elige un proyecto para continuar.": "Choose a project first to continue.",
     "Seleccionado ✓": "Selected ✓",
     "Seleccionar": "Select",
     "Café con Jesús": "Café con Jesús (Coffee with Jesus)",
