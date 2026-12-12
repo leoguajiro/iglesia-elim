@@ -327,7 +327,9 @@
     if (!s || !/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]/.test(s)) return s;
     var trimmed = s.trim();
     if (Object.prototype.hasOwnProperty.call(DICT, trimmed)) {
-      return s.replace(trimmed, DICT[trimmed]);
+      /* Función de reemplazo: el texto inglés puede llevar $10, $25…
+         y como cadena String.replace los leería como patrones $. */
+      return s.replace(trimmed, function () { return DICT[trimmed]; });
     }
     var out = s;
     out = out.replace(/(\d+) fotos\b/g, "$1 photos");
